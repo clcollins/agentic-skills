@@ -1,0 +1,24 @@
+# Local Claude settings
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Python (if scripts are added)
+__pycache__/
+*.py[cod]
+*$py.class
